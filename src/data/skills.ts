@@ -15,9 +15,9 @@ const skills: ISkillListItem[] = [
         icon: "/skills/typescript.svg",
       },
       {
-        title: "Dart",
+        title: "C++",
         level: SkillLevel.Expert,
-        icon: "/skills/dart.svg",
+        icon: "/skills/icons8-c++.svg",
       },
     ],
   },
@@ -85,9 +85,9 @@ const skills: ISkillListItem[] = [
     title: "Mobile App Development",
     items: [
       {
-        title: "Flutter",
+        title: "React-Native",
         level: SkillLevel.Expert,
-        icon: "/skills/flutter.svg",
+        icon: "/skills/react.svg",
       },
       {
         title: "GetX",

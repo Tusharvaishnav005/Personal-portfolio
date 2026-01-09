@@ -7,6 +7,7 @@ const HomeSection3 = dynamic(() => import("@/components/home/Section3"));
 const HomeSection4 = dynamic(() => import("@/components/home/Section4"));
 const HomeSection5 = dynamic(() => import("@/components/home/Section5"));
 const HomeSection6 = dynamic(() => import("@/components/home/Section6"));
+const Footer = dynamic(() => import("@/components/common/Footer"));
 
 const Home = () => {
   return (
@@ -17,6 +18,7 @@ const Home = () => {
       <HomeSection4 id="skills" />
       <HomeSection5 id="projects" />
       <HomeSection6 id="contact" />
+      <Footer />
     </PageBox>
   );
 };

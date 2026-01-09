@@ -3,10 +3,10 @@ import { IExperienceItem } from "@/types";
 const experiences: IExperienceItem[] = [
   {
     designation: "Software Development Engineer",
-    company: "StarApps Studio",
-    startDate: "Jul 2024",
+    company: "Awakey Tech",
+    startDate: "Jul 2025",
     isCurrentJob: true,
-    location: "Pune, India",
+    location: "Jaipur, India",
     description: [
       "Currently working on developing innovative software solutions.",
       "Contributing to large-scale projects with a focus on performance optimization.",
@@ -16,11 +16,11 @@ const experiences: IExperienceItem[] = [
   },
   {
     designation: "Full Stack Developer",
-    company: "Merito",
-    startDate: "Feb 2023",
-    endDate: "Jul 2024",
+    company: "Aayush Bharat",
+    startDate: "May 2024",
+    endDate: "July 2024",
     isCurrentJob: false,
-    location: "Pune, India",
+    location: "Kota, India",
     description: [
       "Developed over 5 web applications with seamless backend API integration.",
       "Streamlined workflows by eliminating redundant data, boosting efficiency.",
@@ -30,24 +30,10 @@ const experiences: IExperienceItem[] = [
     ],
   },
   {
-    designation: "Full Stack Development Intern",
-    company: "TECHOX LLP",
-    startDate: "May 2021",
-    endDate: "Jul 2022",
-    isCurrentJob: false,
-    location: "Remote",
-    description: [
-      "Revamped and enhanced 3+ mobile apps using Flutter.",
-      "Deployed RESTful APIs for seamless app-server integration.",
-      "Integrated Google AdMob to effectively monetize applications.",
-      "Contributed to boosting app functionality and revenue generation.",
-    ],
-  },
-  {
     designation: "Web Development Intern",
-    company: "Career Corner Education Pvt Ltd",
-    startDate: "Jul 2021",
-    endDate: "Nov 2021",
+    company: "Octanet Pvt Ltd",
+    startDate: "May 2023",
+    endDate: "June  2023",
     isCurrentJob: false,
     location: "Remote",
     description: [

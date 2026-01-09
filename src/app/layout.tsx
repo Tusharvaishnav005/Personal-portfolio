@@ -25,9 +25,9 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Nikhil Rajput",
+  title: "Tushar Vaishnav",
   description:
-    "Nikhil Rajput is a proficient Software Engineer and Full Stack Developer from India, skilled in front-end and back-end development using modern tech stacks.",
+    "Tushar Vaishnav is a proficient Software Engineer and Full Stack Developer from India, skilled in front-end and back-end development using modern tech stacks.",
   robots: {
     index: true,
     follow: true,
@@ -39,43 +39,20 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  icons: [
-    {
-      url: "/favicon-16x16.ico",
-      rel: "icon",
-      sizes: "16x16",
-      type: "image/x-icon",
-    },
-    {
-      url: "/favicon-32x32.ico",
-      rel: "icon",
-      sizes: "32x32",
-      type: "image/x-icon",
-    },
-    {
-      url: "/favicon-48x48.ico",
-      rel: "icon",
-      sizes: "48x48",
-      type: "image/x-icon",
-    },
-    {
-      url: "/favicon-64x64.ico",
-      rel: "icon",
-      sizes: "64x64",
-      type: "image/x-icon",
-    },
-  ],
+  icons: {
+    icon: '/icon.svg',
+  },
   keywords: [
-    "nikhil rajput",
-    "nikhil",
+    "tushar vaishnav",
+    "tushar",
     "nixrajput",
-    "nikhil-rajput",
-    "rajput nikhil",
+    "tushar-vaishnav",
+    "vaishnav tushar",
     "founder of nixlab",
     "nixlab founder",
     "full stack developer",
     "indian developer",
-    "nixrajput github",
+    "tushar vaishnav github",
   ],
 };
 

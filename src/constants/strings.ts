@@ -1,38 +1,38 @@
 class Strings {
   static telegram = "Telegram";
-  static telegramLink = "https://telegram.me/nixrajput";
-  static telegramUsername = "nixrajput";
+  static telegramLink = "https://telegram.me/Tushar";
+  static telegramUsername = "Tushar";
 
   static github = "GitHub";
-  static githubLink = "https://www.github.com/nixrajput";
-  static githubUsername = "nixrajput";
+  static githubLink = "https://www.github.com/Tusharvaishnav005";
+  static githubUsername = "Tusharvaishnav005";
 
   static linkedIn = "LinkedIn";
-  static linkedInLink = "https://www.linkedin.com/in/nixrajput";
-  static linkedInUsername = "nixrajput";
+  static linkedInLink = "https://www.linkedin.com/in/tushar-vaishnav-56a090239";
+  static linkedInUsername = "Tushar Vaishnav";
 
   static instagram = "Instagram";
-  static instagramLink = "https://www.instagram.com/nixrajput";
-  static instagramUsername = "nixrajput";
+  static instagramLink = "https://www.instagram.com/_tushar_vsnv05";
+  static instagramUsername = "_tushar_vsnv05";
 
   static twitter = "Twitter";
-  static twitterLink = "https://www.twitter.com/nixrajput07";
-  static twitterUsername = "nixrajput07";
+  static twitterLink = "https://www.twitter.com/tushar";
+  static twitterUsername = "tushar";
 
   static email = "Email";
-  static primaryEmailLink = "mailto:nkr.nikhil.nkr@gmail.com";
-  static primaryEmail = "nkr.nikhil.nkr@gmail.com";
+  static primaryEmailLink = "mailto:tusharvaishnavofficial@gmail.com";
+  static primaryEmail = "tusharvaishnavofficial@gmail.com";
 
   static buyMeACoffee = "BuyMeACoffee";
-  static buyMeACoffeeLink = "https://buymeacoffee.com/nixrajput";
-  static buyMeACoffeeUsername = "nixrajput";
+  static buyMeACoffeeLink = "";
+  static buyMeACoffeeUsername = "tushar";
 
   static koFi = "Ko-Fi";
-  static koFiLink = "https://ko-fi.com/nixrajput";
-  static koFiUsername = "nixrajput";
+  static koFiLink = "https://ko-fi.com/tushar";
+  static koFiUsername = "tushar";
 
-  static fullName = "Nikhil Rajput";
-  static shortName = "nixrajput";
+  static fullName = "Tushar Vaishnav";
+  static shortName = "tushar";
 }
 
 export default Strings;
